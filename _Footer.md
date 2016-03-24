@@ -1,0 +1,1 @@
+[查看「快速开始」章节](https://github.com/pili-engineering/PLStreamingKit/wiki/6-快速开始)
