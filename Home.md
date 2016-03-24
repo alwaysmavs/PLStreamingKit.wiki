@@ -47,4 +47,4 @@ PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，�
 - 已注册七牛账号
 - 通过 pili@qiniu.com 申请并已开通直播权限
 
-## [下一章节「6 快速开始」](https://github.com/pili-engineering/PLStreamingKit/wiki/6-快速开始)
+## 开始阅读下一章节[「6 快速开始」](https://github.com/pili-engineering/PLStreamingKit/wiki/6-快速开始)
