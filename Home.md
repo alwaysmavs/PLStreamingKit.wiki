@@ -19,11 +19,19 @@ PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，�
 - 具有基本的 iOS 开发能力
 - 准备接入七牛云直播
 
-## 3 <a name="3"></a>SDK 最低要求
+## 3 <a name="3"></a>SDK 要求
+
+### 3.1 <a name="3.1"></a> 最低版本要求
 
 - iOS 7
 - iPhone 4 及以上设备
 
+### 3.2 <a name="3.2"></a> 初始化要求
+
+从 [v1.1.6](https://github.com/pili-engineering/PLStreamingKit/releases/tag/v1.1.6) 开始，在使用 SDK 之前，需要保证 `PLStreamingEnv` 被正确初始化 ，否则在初始化核心类 `PLStreamingSession` 的阶段会抛出异常。具体可参看 [Demo](https://github.com/pili-engineering/PLStreamingKit/blob/master/Example/PLStreamingKit/PLAppDelegate.m)。
+```
+StreamingEnv.init(getApplicationContext());
+```
 ## 4 <a name="4"></a>功能及特点
 
 | 功能 | 描述 |
