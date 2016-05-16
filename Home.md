@@ -30,7 +30,7 @@ PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，�
 
 从 [v1.1.6](https://github.com/pili-engineering/PLStreamingKit/releases/tag/v1.1.6) 开始，在使用 SDK 之前，需要保证 `PLStreamingEnv` 被正确初始化 ，否则在初始化核心类 `PLStreamingSession` 的阶段会抛出异常。具体可参看 [Demo](https://github.com/pili-engineering/PLStreamingKit/blob/master/Example/PLStreamingKit/PLAppDelegate.m)。
 ```
-StreamingEnv.init(getApplicationContext());
+[PLStreamingEnv initEnv];
 ```
 ## 4 <a name="4"></a>功能及特点
 
