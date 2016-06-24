@@ -2,7 +2,7 @@
 
 PLStreamingKit 是一个适用于 iOS 的 RTMP 直播推流 SDK，可高度定制化和二次开发。特色是支持 H.264 硬编码，以及支持 AAC-LC 硬编码；同时，还根据移动网络环境的多变性，实现了一套可供开发者灵活选择的编码参数集合。
 
-PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，只包括音视频数据的编码处理和发送。对于需要 SDK 处理摄像头、麦克风采集的需求，推荐使用 PLCameraStreamingKit。
+PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，只包括音视频数据的编码处理和发送。对于需要 SDK 处理摄像头、麦克风采集的需求，推荐使用 [PLCameraStreamingKit](https://github.com/pili-engineering/PLCameraStreamingKit)。
 
 | 功能 | PLStreamingKit | PLCameraStreamingKit |
 |---|---|---|
@@ -16,7 +16,7 @@ PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，�
 
 ## 2 <a name="2"></a>阅读对象
 
-本文档为技术文档，需要阅读者
+本文档为技术文档，需要阅读者：
 
 - 具有基本的 iOS 开发能力
 - 准备接入七牛云直播
@@ -51,7 +51,7 @@ PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，�
 | 支持推流时码率变更 | 更方便定制流畅度/清晰度策略 |
 | 支持弱网丢帧策略 | 不必担心累计延时，保障实时性 |
 | 支持 GPUImage 滤镜对接 | 轻松坐拥 125 种内置滤镜 |
-| 支持后台推流 | 轻松实现边推流变聊天等操作 |
+| 支持后台推流 | 轻松实现边推流边聊天等操作 |
 
 ## 5 <a name="5"></a>前置条件
 
